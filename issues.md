@@ -11,3 +11,5 @@ Python 2.7.12
 ```
 
 how is this intended to run ?
+
+It's a standalone Python package that can be installed with pip. It's not slick enough to automatically /do/ that, but please see the README for the manual steps necessary to install it on your system without colliding with your other Python work.
